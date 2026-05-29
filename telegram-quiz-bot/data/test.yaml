@@ -1,0 +1,15 @@
+test_name: Test
+time_limit: 60
+questions:
+- id: 1
+  question: Спанч Боб квадратний?
+  options:
+  - Так
+  - Ні
+  answer: 1
+- id: 2
+  question: У Сквідварда великий ніс?
+  options:
+  - Так
+  - Ні
+  answer: 0
